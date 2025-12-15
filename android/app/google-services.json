@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "146962105356",
+    "project_id": "staff-attendance-system-ddfe8",
+    "storage_bucket": "staff-attendance-system-ddfe8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146962105356:android:a0ea8e87e3739b5530da29",
+        "android_client_info": {
+          "package_name": "com.example.basicattend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjUrs4ahQcLr3rlRjLLfGnJdD8hLL26ho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
